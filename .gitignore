@@ -1,5 +1,9 @@
 node_modules/
+dist/
 uploads/
-database.db
+.env
+.env.local
+.vercel
 *.log
 .DS_Store
+.env*.local
